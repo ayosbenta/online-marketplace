@@ -1,0 +1,5 @@
+{
+  "name": "CodeCove - Software Marketplace",
+  "description": "A web-based marketplace where developers upload and sell software products like apps, templates, scripts, and plugins. Buyers can purchase and download these products. The application features separate panels for users (buyers/sellers) and administrators.",
+  "requestFramePermissions": []
+}
